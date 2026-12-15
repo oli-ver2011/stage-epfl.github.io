@@ -7,7 +7,7 @@ background-attachment: fixed;
 }
 
 .titre {
-    font-size: 90px;
+    font-size: 73px;
     font-weight: 600;
     text-align: center;
     text-decoration: underline 3px rgb(85, 85, 85);
@@ -16,7 +16,7 @@ background-attachment: fixed;
 
 .programe {
     font-weight: 600;
-    font-size: 50px;
+    font-size: 43px;
     margin-left: 70px;
     margin-top: 20px;
     color: rgb(101, 100, 100);
@@ -40,7 +40,7 @@ table {
 
 th, td {
     border: 2px solid black;
-    width: 200px;
+    width: 195px;
 }
 
 th {
@@ -49,4 +49,13 @@ th {
 
 td {
     background-color: rgb(219, 230, 138);
+}
+
+.top3 {
+    font-weight: 600;
+    font-size: 35px;
+    margin-top: 50px;
+    color: rgb(225, 187, 0);
+    text-align: center;
+
 }
